@@ -6,15 +6,15 @@ This class represents a string of characters in Blink.
 
 * [+(object: Object): String](#object-object-string)
 * [at(index: Int): String](#atindex-int-string)
-* [contains(s: String): Bool](#contains-s-bool)
+* [contains(s: String): Bool](#containss-bool)
 * [endsWith(s: String): Bool](#endswiths-string-bool)
 * [indexOf(s: String): Int](#indexofs-string-int)
 * [length(): Int](#length-int)
-* [replace(oldStr: String, newStr: String): String](#replace-oldstr-string-newstr-string-string)
-* [substring(start: Int): String](#substring-start-int-string)
-* [substring(start: Int, end: Int): String](#substring-start-int-end-int-string)
+* [replace(oldStr: String, newStr: String): String](#replaceoldstr-string-newstr-string-string)
+* [substring(start: Int): String](#substringstart-int-string)
+* [substring(start: Int, end: Int): String](#substringstart-int-end-int-string)
 * [toLower(): String](#tolower-string)
-* [trim(): String](#trim)
+* [trim(): String](#trim-string)
 * [toUpper(): String](#toupper-string)
 
 ### +(obj: Object): String
