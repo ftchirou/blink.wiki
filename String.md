@@ -6,7 +6,7 @@ This class represents a string of characters in Blink.
 
 * [+(object: Object): String](#object-object-string)
 * [at(index: Int): String](#atindex-int-string)
-* [contains(s: String): Bool](#containss-bool)
+* [contains(s: String): Bool](#containss-string-bool)
 * [endsWith(s: String): Bool](#endswiths-string-bool)
 * [indexOf(s: String): Int](#indexofs-string-int)
 * [length(): Int](#length-int)
